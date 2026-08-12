@@ -1,0 +1,436 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+body {
+    background-color: #202020;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    background-color: #161616;
+    border-bottom: 2px solid #c71f25;
+}
+
+main {
+    padding-top: 75px;
+}
+
+nav {
+    max-width: 1200px;
+    min-height: 75px;
+    margin: auto;
+    padding: 0 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.destaque {
+    color: #e3262e;
+}
+
+.logo img {
+    width: 135px;
+    height: 60px;
+    display: block;
+    object-fit: contain;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.links .menu-contato {
+    padding: 9px 17px;
+    border-radius: 4px;
+    background-color: #e3262e;
+    font-weight: bold;
+}
+
+.links .menu-contato:hover {
+    background-color: #b5161c;
+    color: #ffffff;
+}
+
+.links a:hover,
+.redes a:hover {
+    color: #e3262e;
+}
+
+.banner {
+    min-height: 650px;
+    padding: 70px 8%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url("img/bmw.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+}
+
+.banner-texto {
+    width: 620px;
+}
+
+.destaque {
+    margin-bottom: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+h1 {
+    max-width: 600px;
+    font-size: 55px;
+    line-height: 1.1;
+    text-transform: uppercase;
+}
+
+.banner-texto > p:not(.destaque) {
+    margin: 20px 0 30px;
+    font-size: 19px;
+}
+
+.botao {
+    display: inline-block;
+    padding: 12px 25px;
+    border: 0;
+    border-radius: 4px;
+    background-color: #e3262e;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #b5161c;
+}
+
+.sobre,
+.motos,
+.marcas,
+.chamada,
+.contato {
+    max-width: 1200px;
+    margin: auto;
+    padding: 90px 25px;
+}
+
+.sobre {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.sobre-texto,
+.sobre img {
+    width: 50%;
+}
+
+h2 {
+    margin-bottom: 25px;
+    font-size: 36px;
+    text-transform: uppercase;
+}
+
+.sobre-texto p:not(.destaque) {
+    margin-bottom: 15px;
+    color: #d1d1d1;
+}
+
+.sobre img {
+    height: 370px;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+.motos {
+    max-width: none;
+    background-color: #181818;
+    text-align: center;
+}
+
+.motos > h2,
+.motos > .destaque,
+.lista-motos {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.lista-motos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    width: 275px;
+    overflow: hidden;
+    border: 1px solid #3c3c3c;
+    border-radius: 5px;
+    background-color: #292929;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #e3262e;
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    display: block;
+    object-fit: cover;
+}
+
+.card-texto {
+    padding: 20px;
+}
+
+.card h3 {
+    min-height: 58px;
+    font-size: 20px;
+}
+
+.card p {
+    margin: 8px 0;
+    color: #bcbcbc;
+}
+
+.card strong {
+    display: block;
+    margin-bottom: 18px;
+    color: #ffffff;
+    font-size: 21px;
+}
+
+.marcas {
+    text-align: center;
+}
+
+.nomes-marcas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nomes-marcas span {
+    padding: 15px 25px;
+    border: 1px solid #555555;
+    border-radius: 4px;
+    color: #d7d7d7;
+}
+
+.chamada {
+    max-width: none;
+    padding-left: 8%;
+    padding-right: 8%;
+    background-color: #2b2b2b;
+    border-left: 7px solid #e3262e;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.chamada h2 {
+    margin-bottom: 5px;
+}
+
+.contato {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 70px;
+}
+
+.contato-texto,
+form {
+    width: 50%;
+}
+
+.contato-texto > p:not(.destaque) {
+    margin-bottom: 15px;
+    color: #d1d1d1;
+}
+
+form {
+    padding: 30px;
+    border-radius: 5px;
+    background-color: #292929;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 6px;
+}
+
+input,
+textarea {
+    width: 100%;
+    margin-bottom: 18px;
+    padding: 12px;
+    border: 1px solid #555555;
+    border-radius: 4px;
+    background-color: #1c1c1c;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #e3262e;
+    outline: 2px solid #e3262e;
+}
+
+textarea {
+    resize: vertical;
+}
+
+form .botao {
+    align-self: flex-start;
+    cursor: pointer;
+}
+
+footer {
+    min-height: 180px;
+    padding: 40px 8%;
+    background-color: #111111;
+    border-top: 1px solid #444444;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+}
+
+footer p {
+    color: #a8a8a8;
+    font-size: 14px;
+}
+
+.redes {
+    display: flex;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    main {
+        padding-top: 155px;
+    }
+
+    section {
+        scroll-margin-top: 170px;
+    }
+
+    nav,
+    .sobre,
+    .chamada,
+    .contato,
+    footer {
+        flex-direction: column;
+    }
+
+    nav {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .links {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+        font-size: 13px;
+    }
+
+    .banner {
+        min-height: 560px;
+        padding: 50px 25px;
+        background-position: 58% center;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    .sobre,
+    .motos,
+    .marcas,
+    .chamada,
+    .contato {
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+
+    .sobre-texto,
+    .sobre img,
+    .contato-texto,
+    form {
+        width: 100%;
+    }
+
+    .sobre img {
+        height: 260px;
+    }
+
+    .lista-motos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .chamada,
+    footer {
+        align-items: flex-start;
+    }
+
+    .contato {
+        gap: 35px;
+    }
+}
